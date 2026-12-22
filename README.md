@@ -187,7 +187,7 @@ Key findings (CSV files in [`sample_outputs/`](sample_outputs)):
 
 To avoid further charges, delete the resource group in the [Azure portal](https://portal.azure.com).
 
-![Clean up](Screenshots/07-cleanup/07-delete-resource-group.png)
+![Clean up](Screenshots/Cleanup.png)
 
 ## Acknowledgement
 
