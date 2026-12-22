@@ -183,7 +183,22 @@ Key findings (CSV files in [`sample_outputs/`](sample_outputs)):
 - `.env` is git-ignored. Never commit endpoints, keys or tokens.
 - Delete the Azure resources when you finish, to avoid further charges.
 
-## Credits
+## Clean up
+
+To avoid further charges, delete the resource group in the [Azure portal](https://portal.azure.com).
+
+![Clean up](Screenshots/07-cleanup/07-delete-resource-group.png)
+
+## Acknowledgement
 
 Built as a hands-on lab with K21Academy, based on the Microsoft Learn *AI agents* lab
 "Build an agent with the portal and VS Code".
+
+---
+## 👤 Author
+
+**Narasimha Murthy** — AI/ML Engineer: 🔗 [LinkedIn](https://www.linkedin.com/in/mmurthy25) · 💻 [GitHub](https://github.com/ms-murthy)
+ 
+
+⭐ If this project helped you, consider starring the repo!
+
