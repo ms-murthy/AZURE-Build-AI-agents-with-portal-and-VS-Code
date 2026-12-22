@@ -1,0 +1,10 @@
+metric,value
+pearson_r_all,0.9742468128064563
+pearson_p_all,3.2255686380390324e-52
+spearman_r_all,0.9893031709969773
+spearman_p_all,5.61485540833144e-67
+pearson_r_highCPU,0.978788190986633
+pearson_p_highCPU,3.83664956148266e-13
+spearman_r_highCPU,0.9828499843553545
+spearman_p_highCPU,6.386401085786229e-14
+cpu_high_threshold,80.0

@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+labenv/
+venv/
+agent_outputs/
